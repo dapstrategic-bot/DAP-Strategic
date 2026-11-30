@@ -3,3 +3,15 @@
 .year-selector{top:var(--research-header-height,125px)!important}html{scroll-padding-top:calc(var(--research-header-height,125px) + 125px)}html[lang=en] .topinner nav{gap:24px}html[lang=en] .topinner nav a{font-size:14px}html[lang=en] .kpi h3{min-height:42px}html[lang=en] .financial-kpi>p{min-height:42px}html[lang=en] .brand small{letter-spacing:1.7px}html[lang=en] .reading-note p{line-height:1.75}html[lang=en] .period-panel select{min-width:180px}html[lang=en] .financial-kpi strong{white-space:normal}.preview-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}.preview-cards>a{color:inherit;text-decoration:none}.preview-cards span{color:#dfc67e}.preview-cards .panel:hover{border-color:#dfc67e}
 @media(max-width:900px){.locale-bar{padding:9px 18px}.locale-links{gap:14px;font-size:12px}html[lang=en] .topinner{flex-wrap:wrap}html[lang=en] .topinner nav{flex-basis:100%;order:3;overflow-x:auto;white-space:nowrap}html[lang=en] .reporttag{display:none}.preview-cards{grid-template-columns:1fr}}
 @media(max-width:520px){.locale-links a:first-child{display:none}.locale-links{gap:12px}.language-switch button{padding:4px 10px}.locale-bar{gap:8px}.financial-kpis{grid-template-columns:1fr 1fr}html[lang=en] .financial-kpi>p{min-height:58px}.mockup-notice{font-size:11px}}
+
+
+/* Approved Template CTA on the One Report and financial directories. */
+
+.df-template-actions{margin-top:25px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.df-template-btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;padding:13px 24px;min-height:50px;background:#06c755;border:1px solid #06c755;border-radius:7px;color:#fff!important;font-size:16px;font-weight:700;line-height:1.5;text-decoration:none}
+.df-template-btn:hover{background:#05ad4a;border-color:#05ad4a}
+.df-template-btn:focus-visible{outline:3px solid #e2c579;outline-offset:4px}
+.df-template-line{border-radius:6px;background:white;color:#06a948;padding:1px 5px;font:700 11px/21px Arial,sans-serif}
+.df-template-actions .df-template-note{font-size:14px!important;line-height:1.7!important;color:#a8b6ca!important;margin:0!important;max-width:none!important}
+.dap-contact-bar .contact-line[data-template-request] strong{font-size:18px}
+@media(max-width:760px){.df-template-actions{margin-top:21px;gap:10px;width:100%}.df-template-btn{width:100%;padding:12px 14px;font-size:15px}.df-template-actions .df-template-note{font-size:13px!important}.dap-contact-bar .contact-line[data-template-request] strong{font-size:clamp(10px,2.7vw,13px)}}
