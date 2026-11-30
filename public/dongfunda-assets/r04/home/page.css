@@ -14,3 +14,16 @@ body{padding-bottom:115px}.dap-footer{background:#050a14;border-top:1px solid #2
 .dongfunda-nav .public-one-report{color:var(--gold)}.public-report-note{padding:19px 0;color:#bed0e8;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:15px;margin-top:20px}.locked-foot>a{color:var(--gold);font-size:14px}
 
 .research-hub{padding-top:28px;padding-bottom:28px;border-bottom:1px solid var(--line)}.research-hub h1{font-size:clamp(24px,2.5vw,34px);line-height:1.5;letter-spacing:0;margin:0 0 12px}.research-hub p{font-size:16px;color:var(--muted);line-height:1.8;margin:0 0 18px}
+
+/* Approved Template request CTA — scoped to the DongFunda home hero. */
+.research-hub .template-line{background:#06c755;color:#fff;font-weight:700;gap:10px;border-color:#06c755}
+.research-hub .template-line:hover{background:#05ad4a}
+.research-hub .line-bubble{background:white;color:#06a948;border-radius:7px;padding:1px 5px;font:700 11px/21px Arial,sans-serif}
+.research-hub .template-note{font-size:14px;color:#a8b6ca;margin:15px 0 0}
+.dap-contact-bar .contact-line[data-template-request] strong{font-size:18px}
+@media(max-width:760px){
+ .research-hub .hero-actions{display:grid;grid-template-columns:1fr;gap:10px}
+ .research-hub .hero-actions .btn{width:100%;min-height:49px}
+ .research-hub .template-note{font-size:13px;line-height:1.7}
+ .dap-contact-bar .contact-line[data-template-request] strong{font-size:clamp(10px,2.7vw,13px)}
+}

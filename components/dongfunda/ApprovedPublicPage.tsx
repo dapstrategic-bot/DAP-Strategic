@@ -4,11 +4,12 @@ import { trackContactIntent, type ContactChannel } from '@/lib/contact-analytics
 import {prepareResearchHtml,mountResearchLanguage,type ResearchLocale} from '@/lib/dongfunda/research-language';
 import {researchLanguageSeo} from '@/lib/dongfunda/research-copy';
 import {fourChannelContactHtml} from '@/lib/dongfunda/contact-bar';
+import {trackTemplateRequest} from '@/lib/dongfunda/template-request-analytics';
 
 export default function ApprovedPublicPage({html, page,locale='th'}: {html:string; page:'home'|'library'|'bdms'|'hmpro'|'cpall';locale?:ResearchLocale}) {
   const root = useRef<HTMLDivElement>(null);
   const path=page==='library'?'/dongfunda/one-report':`/dongfunda/one-report/${page}`;
-  const content=page==='home'?fourChannelContactHtml(html):prepareResearchHtml(html,locale,path);
+  const content=page==='home'?fourChannelContactHtml(html,true):prepareResearchHtml(html,locale,path);
   useEffect(() => {
     let cancelled = false;
     const nodes: HTMLScriptElement[] = [];
@@ -33,7 +34,9 @@ export default function ApprovedPublicPage({html, page,locale='th'}: {html:strin
       if (!link) return;
       const href=link.href;
       const channel:ContactChannel|undefined = /lin.ee|line.me/.test(href)?'line': /wa.me/.test(href)?'whatsapp':href.startsWith('tel:')?'phone':/facebook.com/.test(href)?'facebook':/youtube.com/.test(href)?'youtube':undefined;
-      if(channel) trackContactIntent(channel,link.closest('.dap-contact-bar')?'contact_bar':link.closest('footer')?'footer':'header');
+      const templateSection=link.dataset.templateRequest;
+      if(channel==='line' && (templateSection==='home_hero'||templateSection==='contact_bar')) trackTemplateRequest(templateSection);
+      if(channel) trackContactIntent(channel,templateSection==='home_hero'?'home_hero':link.closest('.dap-contact-bar')?'contact_bar':link.closest('footer')?'footer':'header');
     };
     const el=root.current; el?.addEventListener('click',track);
     return ()=>{cancelled=true;disposeLanguage();nodes.forEach(n=>n.remove());el?.removeEventListener('click',track);};
