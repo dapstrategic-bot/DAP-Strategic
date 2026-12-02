@@ -1,7 +1,7 @@
 // One inventory for canonical research URLs; never publish drafts or redirects.
 const fs=require('node:fs');
 const catalog=require('../lib/dongfunda/research-catalog.json');
-function pathsFor(catalog){const thai=[...catalog.sections.map(s=>'/dongfunda/'+s.slug),...catalog.companies.flatMap(c=>c.reports.filter(r=>r.published).map(r=>'/dongfunda/'+r.section+'/'+c.slug))];return [...thai,...thai.map(path=>'/en'+path)];}
+function pathsFor(catalog){const thai=[...catalog.sections.map(s=>'/dongfunda/'+s.slug),...catalog.companies.flatMap(c=>c.reports.filter(r=>r.published).map(r=>'/dongfunda/'+r.section+'/'+c.slug))];const thaiOnly=new Set(catalog.companies.flatMap(c=>c.reports.filter(r=>r.published&&r.thaiOnly).map(r=>'/dongfunda/'+r.section+'/'+c.slug)));return [...thai,...thai.filter(path=>!thaiOnly.has(path)).map(path=>'/en'+path)];}
 function sync(){
 const paths=pathsFor(catalog);
 const sections=new Set(catalog.sections.map(s=>s.slug));

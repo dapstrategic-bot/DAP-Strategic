@@ -1,0 +1,119 @@
+{
+  "years_be": [
+    2564,
+    2565,
+    2566,
+    2567,
+    2568
+  ],
+  "as_of": "2026-11-29",
+  "metrics": {
+    "capacity_equity_total_mw": [
+      9115.04,
+      9787.32,
+      10848,
+      10814.83,
+      9586.24
+    ],
+    "capacity_equity_operating_mw": [
+      7181.2,
+      7842.76,
+      7903.82,
+      9056.13,
+      8220.24
+    ],
+    "capacity_equity_development_mw": [
+      1933.84,
+      1944.56,
+      2944.18,
+      1758.7,
+      1366
+    ],
+    "revenue_thb_m": [
+      44342.65,
+      81788.08,
+      50648.13,
+      42203.21,
+      35918.67
+    ],
+    "profit_parent_thb_m": [
+      7818.8,
+      5782.07,
+      5167.25,
+      6126.78,
+      6220
+    ],
+    "ebitda_company_defined_thb_m": [
+      11710.97,
+      12811.71,
+      14124,
+      15906,
+      15322
+    ],
+    "cash_and_equivalents_thb_m": [
+      6961.494467,
+      34341.174186,
+      23563.040852,
+      8929.51848,
+      14253.245836
+    ],
+    "cfo_consolidated_thb_m": [
+      7153.57129,
+      7504.767532,
+      10744.689837,
+      8143.37639,
+      12351.278043
+    ],
+    "dividends_received_investing_thb_m": [
+      2208.834448,
+      2810.195022,
+      2142.363545,
+      4734.449003,
+      4911.618163
+    ],
+    "liabilities_total_thb_m": [
+      77737.52,
+      122175.01,
+      106345.5,
+      107962.57,
+      130357.36
+    ],
+    "liabilities_to_equity": [
+      0.98,
+      1.14,
+      0.99,
+      1.01,
+      1.21
+    ],
+    "dividend_fiscal_year_thb_per_share": [
+      2.5,
+      1.6,
+      1.6,
+      1.6,
+      1.6
+    ],
+    "dividend_fiscal_year_total_thb_m": [
+      3625,
+      3480,
+      3480,
+      3480,
+      3480
+    ],
+    "eps_basic_thb": [
+      5.39,
+      3.15,
+      2.38,
+      2.82,
+      2.86
+    ]
+  },
+  "notes": [
+    "Capacity includes development; operating capacity 2021-2024 summed from geographic operating subtotals. Development = total minus operating.",
+    "2021 cashflow uses restated comparative in 2022 report. Other cashflow figures cross-checked against subsequent report comparatives.",
+    "2025 profit/EBITDA rounded to million baht from company financial highlights.",
+    "EBITDA follows company definition excluding FX and finance-lease-receivable changes; not a cashflow measure.",
+    "Liabilities are total liabilities, not interest-bearing debt. CFO excludes investing dividends and financing-classified interest payments.",
+    "DPS belongs to fiscal-year earnings; not cash paid within same calendar year. 2022 share capital increase changes per-share comparison.",
+    "2025 HKP became subsidiary on 1 October; comparison includes consolidation-perimeter changes."
+  ]
+}

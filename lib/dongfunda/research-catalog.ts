@@ -16,3 +16,7 @@ export function publishedReports(section?:ResearchSection) {
   return catalog.companies.flatMap(company=>company.reports.filter(r=>r.published&&(!section||r.section===section)).map(report=>({company,report,path:reportPath(report.section as ResearchSection,company.slug)})));
 }
 export const researchPaths = [...catalog.sections.map(s=>sectionPath(s.slug as ResearchSection)),...publishedReports().map(r=>r.path)];
+export const bilingualResearchPaths = [
+  ...catalog.sections.map(s=>sectionPath(s.slug as ResearchSection)),
+  ...publishedReports().filter(({report})=>!('thaiOnly' in report && report.thaiOnly)).map(r=>r.path),
+];

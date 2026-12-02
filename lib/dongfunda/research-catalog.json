@@ -68,6 +68,23 @@
           "description": "สรุป One Report CPALL ย้อนหลัง 5 ปี ดูรายได้ กำไร สัดส่วนอาหารและเครื่องดื่ม สาขา 7-Eleven ร้านบริษัท SBP และผู้รับสิทธิช่วงอาณาเขต พร้อมกราฟเลือกปี ดูฟรี"
         }
       ]
+    },
+    {
+      "slug": "ratch",
+      "ticker": "RATCH",
+      "name": "บริษัท ราช กรุ๊ป จำกัด (มหาชน)",
+      "exchange": "SET",
+      "sector": "Energy & Utilities",
+      "reports": [
+        {
+          "section": "one-report",
+          "published": true,
+          "thaiOnly": true,
+          "coverage": "2564–2568",
+          "title": "RATCH สรุป One Report 2564–2568 | กำลังผลิต กำไร เงินสดและปันผล | DongFunda",
+          "description": "สรุป One Report RATCH ย้อนหลัง 5 ปี เปรียบเทียบกำลังผลิต รายได้ กำไร กระแสเงินสด หนี้สิน และเงินปันผล พร้อมโอกาสทางธุรกิจ ดูฟรี"
+        }
+      ]
     }
   ]
 }
