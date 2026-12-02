@@ -9,3 +9,16 @@
 @media(max-width:600px){.ratch-report{font-size:15px}.ratch-report .preview{font-size:11px;padding:6px 12px}.ratch-report main{padding:20px 16px 35px}.ratch-report .header-inner{padding:16px;gap:12px}.ratch-report .brand b{font-size:22px}.ratch-report .support{width:100%;order:4;margin-top:4px}.ratch-report .support a{flex:1;font-size:13px}.ratch-report .brand img{width:50px;height:50px}.ratch-report .report-tag{display:block;margin-left:auto;font-size:10px}.ratch-report nav a{font-size:12px}.ratch-report h1{font-size:32px}.ratch-report .hero{display:block;padding:0 0 23px}.ratch-report .breadcrumb{margin-bottom:18px;font-size:12px}.ratch-report .lead{font-size:15px}.ratch-report .scope{margin-top:22px;padding:0;border:0;display:flex;flex-wrap:wrap;align-items:center;gap:5px 15px}.ratch-report .scope strong{font-size:24px}.ratch-report .scope small{width:100%;font-size:12px}.ratch-report .scope small br{display:none}.ratch-report .year-selector{display:block;padding:10px 0 12px}.ratch-report .year-selector p{font-size:13px;margin-bottom:6px}.ratch-report #year-tabs{gap:6px}.ratch-report #year-tabs button{padding:10px 0;flex:1;min-width:0;font-size:14px}.ratch-report #selected-label{text-align:left;font-size:12px;margin:8px 0 0}.ratch-report .kpis{gap:10px}.ratch-report .kpi{padding:14px}.ratch-report .kpi strong{font-size:25px}.ratch-report .kpi p{font-size:12px}.ratch-report .kpi small{font-size:11px}.ratch-report .year-story{display:block;padding:15px}.ratch-report .year-story p{font-size:13px;margin-top:6px}.ratch-report .panel{padding:18px 14px;border-radius:14px}.ratch-report .section-head{display:block}.ratch-report .badge{display:inline-block;margin:5px 0 12px}.ratch-report h2{font-size:21px}.ratch-report h3{font-size:17px}.ratch-report .muted,.ratch-report .note p{font-size:13px}.ratch-report .legend{gap:12px;font-size:12px}.ratch-report .capacity-grid{gap:10px}.ratch-report .chart-note{font-size:12px}.ratch-report .capacity-detail>div{font-size:14px}.ratch-report .note{padding:13px}.ratch-report .two-col{gap:18px}.ratch-report .event strong{font-size:29px}.ratch-report .contact-bar{width:calc(100% - 16px);right:8px;bottom:8px;border-radius:10px}.ratch-report .contact-bar b{font-size:13px}.ratch-report .contact-bar span{font-size:9px;margin-top:4px;white-space:nowrap}.ratch-report .contact-bar a{padding:12px 2px}.ratch-report .opportunity-grid article{padding:16px}.ratch-report .attribution{font-size:12px}.ratch-report .section-title{margin-top:26px}.ratch-report footer{padding-bottom:125px}}
 
 .ratch-report section[id]{scroll-margin-top:calc(var(--header-height) + 100px)}
+
+.ratch-report nav { flex-wrap: wrap; column-gap: 16px; row-gap: 8px; }
+.ratch-report #pipeline .opportunity-grid { margin-bottom: 18px; }
+.ratch-report .ratch-research-source { margin: 16px 0 0; }
+.ratch-report .ratch-research-source a { color: var(--gold); text-decoration: underline; }
+.ratch-report .ratch-broker-details { margin-top: 18px; }
+.ratch-report .ratch-broker-details summary { color: var(--gold); cursor: pointer; }
+.ratch-report .ratch-broker-details table { min-width: 460px; }
+
+@media (max-width: 950px) {
+  .ratch-report nav { justify-content: flex-start; }
+  .ratch-report #pipeline, .ratch-report #analyst-summary { scroll-margin-top: 120px; }
+}
