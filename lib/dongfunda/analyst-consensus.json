@@ -1,0 +1,441 @@
+{
+  "asof": "2026-12-02",
+  "asof_label": "2 ธันวาคม 2569",
+  "target_year": 2569,
+  "forecast_years": [
+    2569,
+    2570
+  ],
+  "bdms": {
+    "symbol": "BDMS",
+    "price": 20.75,
+    "average": 24.36,
+    "median": 24.5,
+    "low": 20.5,
+    "high": 28.75,
+    "count": 22,
+    "buy": 20,
+    "hold": 2,
+    "sell": 0,
+    "eps": [
+      1.01,
+      1.08
+    ],
+    "profit": [
+      16138.24,
+      17131.43
+    ],
+    "brokers": [
+      [
+        "DBSV",
+        23,
+        "Buy",
+        "27/11/2569"
+      ],
+      [
+        "LHS",
+        25,
+        "Buy",
+        "26/11/2569"
+      ],
+      [
+        "YUANTA",
+        24.1,
+        "Buy",
+        "26/11/2569"
+      ],
+      [
+        "GLOBLEX",
+        27.7,
+        "Buy",
+        "23/11/2569"
+      ],
+      [
+        "FSSIA",
+        28.75,
+        "Buy",
+        "20/11/2569"
+      ],
+      [
+        "KGI",
+        23.5,
+        "Outperform Market",
+        "20/11/2569"
+      ],
+      [
+        "ASPS",
+        25,
+        "Buy",
+        "19/11/2569"
+      ],
+      [
+        "TRINITY",
+        26.5,
+        "Buy",
+        "19/11/2569"
+      ],
+      [
+        "TISCO",
+        24.5,
+        "Buy",
+        "19/11/2569"
+      ],
+      [
+        "KSS",
+        25,
+        "Buy",
+        "19/11/2569"
+      ],
+      [
+        "ASL",
+        22.8,
+        "Buy",
+        "19/11/2569"
+      ],
+      [
+        "INVX",
+        24.8,
+        "Outperform Market",
+        "19/11/2569"
+      ],
+      [
+        "UOBKHST",
+        27,
+        "Buy",
+        "19/11/2569"
+      ],
+      [
+        "LIB",
+        23.35,
+        "Buy",
+        "19/11/2569"
+      ],
+      [
+        "CGSI",
+        24.5,
+        "Buy",
+        "17/11/2569"
+      ],
+      [
+        "KTX",
+        22.8,
+        "Outperform Market",
+        "17/11/2569"
+      ],
+      [
+        "PST",
+        25,
+        "Buy",
+        "17/11/2569"
+      ],
+      [
+        "BLS",
+        23,
+        "Buy",
+        "17/11/2569"
+      ],
+      [
+        "KINGSFORD",
+        25.3,
+        "Buy",
+        "17/11/2569"
+      ],
+      [
+        "PI",
+        23,
+        "Buy",
+        "17/11/2569"
+      ],
+      [
+        "KS",
+        20.8,
+        "Neutral",
+        "28/10/2569"
+      ],
+      [
+        "MST",
+        20.5,
+        "Hold",
+        "09/09/2569"
+      ]
+    ],
+    "source": "https://www.settrade.com/th/equities/quote/BDMS/analyst-consensus",
+    "provenance": "Read from rendered Settrade IAA Consensus summary and expanded broker table on 2026-12-02 Asia/Bangkok; target statistics are source-displayed rounded values; reports cover trailing 90 days. Not a live feed."
+  },
+  "hmpro": {
+    "symbol": "HMPRO",
+    "price": 6.24,
+    "average": 7.54,
+    "median": 7.2,
+    "low": 7,
+    "high": 10,
+    "count": 17,
+    "buy": 14,
+    "hold": 3,
+    "sell": 0,
+    "eps": [
+      0.47,
+      0.49
+    ],
+    "profit": [
+      6087.26,
+      6401.78
+    ],
+    "brokers": [
+      [
+        "KS",
+        7.7,
+        "Outperform Market",
+        "24/11/2569"
+      ],
+      [
+        "PST",
+        7.25,
+        "Buy",
+        "05/11/2569"
+      ],
+      [
+        "TISCO",
+        10,
+        "Buy",
+        "05/11/2569"
+      ],
+      [
+        "KGI",
+        7.2,
+        "Outperform Market",
+        "04/11/2569"
+      ],
+      [
+        "ASPS",
+        7.1,
+        "Buy",
+        "04/11/2569"
+      ],
+      [
+        "LHS",
+        7.1,
+        "Trading Buy",
+        "04/11/2569"
+      ],
+      [
+        "KSS",
+        7,
+        "Neutral",
+        "04/11/2569"
+      ],
+      [
+        "UOBKHST",
+        8,
+        "Buy",
+        "04/11/2569"
+      ],
+      [
+        "YUANTA",
+        8,
+        "Buy",
+        "04/11/2569"
+      ],
+      [
+        "PI",
+        7.5,
+        "Buy",
+        "04/11/2569"
+      ],
+      [
+        "FSSIA",
+        7.7,
+        "Buy",
+        "03/11/2569"
+      ],
+      [
+        "KTX",
+        7.2,
+        "Outperform Market",
+        "03/11/2569"
+      ],
+      [
+        "CGSI",
+        7,
+        "Buy",
+        "28/10/2569"
+      ],
+      [
+        "INVX",
+        8.2,
+        "Outperform Market",
+        "28/10/2569"
+      ],
+      [
+        "BLS",
+        7,
+        "Hold",
+        "28/10/2569"
+      ],
+      [
+        "DAOLSEC",
+        7,
+        "Buy",
+        "27/10/2569"
+      ],
+      [
+        "DBSV",
+        7.2,
+        "Hold",
+        "22/09/2569"
+      ]
+    ],
+    "source": "https://www.settrade.com/th/equities/quote/HMPRO/analyst-consensus",
+    "provenance": "Read from rendered Settrade IAA Consensus summary and expanded broker table on 2026-12-02 Asia/Bangkok; target statistics are source-displayed rounded values; reports cover trailing 90 days. Not a live feed."
+  },
+  "cpall": {
+    "symbol": "CPALL",
+    "price": 50.75,
+    "average": 61.31,
+    "median": 62,
+    "low": 48,
+    "high": 68,
+    "count": 21,
+    "buy": 20,
+    "hold": 1,
+    "sell": 0,
+    "eps": [
+      3.46,
+      3.76
+    ],
+    "profit": [
+      30746.06,
+      33766.08
+    ],
+    "source": "https://www.settrade.com/th/equities/quote/CPALL/analyst-consensus",
+    "provenance": "Read from rendered Settrade IAA Consensus summary and expanded broker table on 2026-12-02 Asia/Bangkok; target statistics are source-displayed rounded values; reports cover trailing 90 days. Not a live feed.",
+    "brokers": [
+      [
+        "YUANTA",
+        62,
+        "Buy",
+        "02/12/2569"
+      ],
+      [
+        "DBSV",
+        65,
+        "Buy",
+        "27/11/2569"
+      ],
+      [
+        "TISCO",
+        59,
+        "Buy",
+        "26/11/2569"
+      ],
+      [
+        "ASPS",
+        52.5,
+        "Buy",
+        "25/11/2569"
+      ],
+      [
+        "KSS",
+        68,
+        "Buy",
+        "25/11/2569"
+      ],
+      [
+        "INVX",
+        62,
+        "Outperform Market",
+        "25/11/2569"
+      ],
+      [
+        "KS",
+        64,
+        "Outperform Market",
+        "25/11/2569"
+      ],
+      [
+        "FSSIA",
+        65,
+        "Buy",
+        "18/11/2569"
+      ],
+      [
+        "TRINITY",
+        63,
+        "Buy",
+        "17/11/2569"
+      ],
+      [
+        "KGI",
+        62,
+        "Outperform Market",
+        "16/11/2569"
+      ],
+      [
+        "PST",
+        58.5,
+        "Buy",
+        "16/11/2569"
+      ],
+      [
+        "UOBKHST",
+        63,
+        "Buy",
+        "16/11/2569"
+      ],
+      [
+        "LHS",
+        60,
+        "Buy",
+        "16/11/2569"
+      ],
+      [
+        "KTX",
+        48,
+        "Neutral",
+        "12/11/2569"
+      ],
+      [
+        "CGSI",
+        61.5,
+        "Buy",
+        "12/11/2569"
+      ],
+      [
+        "PI",
+        63,
+        "Buy",
+        "12/11/2569"
+      ],
+      [
+        "BLS",
+        62,
+        "Buy",
+        "12/11/2569"
+      ],
+      [
+        "KINGSFORD",
+        61,
+        "Buy",
+        "12/11/2569"
+      ],
+      [
+        "DAOLSEC",
+        63,
+        "Buy",
+        "12/11/2569"
+      ],
+      [
+        "GLOBLEX",
+        65,
+        "Buy",
+        "11/11/2569"
+      ],
+      [
+        "TNS",
+        60,
+        "Buy",
+        "27/10/2569"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "checkedOn": "2026-12-03",
+  "hmpro": [
+    {
+      "state": "plan",
+      "th": ["แผนไตรมาส 4/2569", "Hybrid Store เพิ่ม 2 แห่งตามแผน", "แผนที่บริษัทนำเสนอเมื่อ 2 พ.ย. 2569 ระบุ Hybrid Store 18 แห่งจากสาขารวม 135 แห่ง ณ สิ้นปี 2569 เทียบกับ Hybrid 16 แห่งจาก 134 สาขา ณ สิ้นไตรมาส 3 การเพิ่ม Hybrid รวมการปรับรูปแบบสาขาเดิมด้วย"],
+      "en": ["Q4 2026 plan", "Two additional Hybrid stores in the plan", "The 2 November 2026 presentation projects 18 Hybrid stores out of 135 stores at year-end, versus 16 out of 134 at Q3 end. Hybrid growth includes conversions of existing stores."],
+      "source": "https://hmpro.listedcompany.com/misc/presentation/20261102-hmpro-oppday-3q2026.pdf#page=24",
+      "sourceName": "HMPRO Opportunity Day Q3/2026 · p. 24"
+    },
+    {
+      "state": "reported",
+      "th": ["เปิดให้บริการ 30 ต.ค. 2569", "Hybrid Store ภูเก็ต (อนุสาวรีย์)", "โฮมโปรและเมกาโฮมใช้พื้นที่เดียวกันในอำเภอถลาง ให้บริการทั้งกลุ่มเจ้าของบ้านและช่างผู้รับเหมา"],
+      "en": ["Opened 30 Oct 2026", "Phuket (Monument) Hybrid Store", "The Thalang location combines HomePro and Mega Home, serving homeowners and contractors."],
+      "source": "https://www.homepro.co.th/m/new-event/content.jsp?id1=NEWSEVENTS-03&id2=8916168&id3=03",
+      "sourceName": "HomePro · Phuket Hybrid Store"
+    },
+    {
+      "state": "reported",
+      "th": ["ดำเนินการแล้ว · ไตรมาส 3/2569", "เมกาโฮม มีนบุรี ปรับเป็น Hybrid Store", "สิ้นไตรมาส 3 บริษัทมี 134 สาขา รวม Hybrid 16 แห่ง"],
+      "en": ["Completed · Q3 2026", "Mega Home Min Buri converted to Hybrid", "The company had 134 stores at the end of Q3, including 16 Hybrid stores."],
+      "source": "https://weblink.set.or.th/dat/news/202610/0661NWS271020260730077820T.pdf#page=2",
+      "sourceName": "HMPRO MD&A Q3/2026 · p. 2"
+    }
+  ],
+  "cpall": [
+    {
+      "state": "plan",
+      "th": ["แผนปี 2569 · ประเทศไทย", "เปิด 7-Eleven ใหม่ประมาณ 700 สาขา", "บริษัทวางแผนขยายร้านในทำเลที่มีศักยภาพ ทั้งพื้นที่ชุมชน แนวโครงสร้างพื้นฐาน และแหล่งท่องเที่ยว"],
+      "en": ["2026 plan · Thailand", "About 700 new 7-Eleven stores", "The company plans to expand into promising locations near communities, infrastructure and tourist destinations."],
+      "source": "https://weblink.set.or.th/dat/news/202611/0737NWS111120261714435460T.pdf#page=7",
+      "sourceName": "CP ALL MD&A Q3/2026 · p. 7"
+    },
+    {
+      "state": "plan",
+      "th": ["แผนปี 2569 · สปป.ลาว", "ขยายสาขาในลาวต่อ", "บริษัทระบุแผนเปิดร้านเพิ่มในปี 2569 และรายงานว่ามี 35 สาขา ณ 30 ก.ย. 2569"],
+      "en": ["2026 plan · Laos", "Further store expansion in Laos", "The company plans additional openings in 2026 and reported 35 stores as of 30 September 2026."],
+      "source": "https://weblink.set.or.th/dat/news/202611/0737NWS111120261714435460T.pdf#page=7",
+      "sourceName": "CP ALL MD&A Q3/2026 · pp. 4, 7"
+    },
+    {
+      "state": "plan",
+      "th": ["งบลงทุนตามแผนปี 2569", "ร้านใหม่ ปรับปรุงร้านเดิม และระบบรองรับ", "บริษัทคาดงบลงทุนธุรกิจร้านสะดวกซื้อรวม 12,000–13,600 ล้านบาท โดยกรอบสำหรับร้านใหม่อยู่ที่ 3,800–4,600 ล้านบาท"],
+      "en": ["Planned 2026 capex", "New stores, renovations and supporting systems", "The company projects THB 12,000–13,600 million of convenience-store capex, including THB 3,800–4,600 million for new stores."],
+      "source": "https://weblink.set.or.th/dat/news/202611/0737NWS111120261714435460T.pdf#page=7",
+      "sourceName": "CP ALL MD&A Q3/2026 · p. 7"
+    },
+    {
+      "state": "reported",
+      "th": ["ดำเนินการแล้ว · ไตรมาส 3/2569", "เปิดสุทธิ 207 สาขาในไทย", "สิ้นไตรมาส 3 มี 7-Eleven ในไทยรวม 16,491 สาขา โดย 207 สาขาเป็นยอดเพิ่มสุทธิในไตรมาส"],
+      "en": ["Reported · Q3 2026", "207 net openings in Thailand", "The Thai 7-Eleven network reached 16,491 stores at the end of Q3, after 207 net openings in the quarter."],
+      "source": "https://weblink.set.or.th/dat/news/202611/0737NWS111120261714435460T.pdf#page=4",
+      "sourceName": "CP ALL MD&A Q3/2026 · pp. 3–4"
+    }
+  ]
+}

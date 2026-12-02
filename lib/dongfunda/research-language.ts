@@ -1,9 +1,15 @@
 import translations from './research-translations.json';
+import pipeline from './one-report-pipeline.json';
 import {fourChannelContactHtml} from './contact-bar';
 import {addResearchTemplateCta} from './research-template-cta';
 
 export type ResearchLocale = 'th' | 'en';
-const dictionary:Record<string,string> = translations;
+const pipelineTranslations = [...pipeline.hmpro, ...pipeline.cpall]
+  .flatMap(({th,en}) => th.map((phrase, index) => [phrase,en[index]]));
+const dictionary:Record<string,string> = {
+  ...translations,
+  ...Object.fromEntries(pipelineTranslations),
+};
 const ordered=Object.entries(dictionary).filter(([key])=>key!=='ปี').sort((a,b)=>b[0].length-a[0].length);
 export function researchEnglish(source:string):string {
   const trimmed=source.trim();

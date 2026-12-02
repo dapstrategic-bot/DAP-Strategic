@@ -8,6 +8,7 @@ import {trackTemplateRequest,isTemplateRequestSection} from '@/lib/dongfunda/tem
 
 export default function ApprovedPublicPage({html, page,locale='th'}: {html:string; page:'home'|'library'|'bdms'|'hmpro'|'cpall';locale?:ResearchLocale}) {
   const root = useRef<HTMLDivElement>(null);
+  const isStockReport = page === 'bdms' || page === 'hmpro' || page === 'cpall';
   const path=page==='library'?'/dongfunda/one-report':`/dongfunda/one-report/${page}`;
   const content=page==='home'?fourChannelContactHtml(html,true):prepareResearchHtml(html,locale,path);
   useEffect(() => {
@@ -30,6 +31,18 @@ export default function ApprovedPublicPage({html, page,locale='th'}: {html:strin
     }
     load();
     const track = (e: MouseEvent) => {
+      const filter = (e.target as Element).closest<HTMLButtonElement>('button[data-project-filter]');
+      const pipeline = filter?.closest('.project-pipeline');
+      if (filter && pipeline) {
+        const state = filter.dataset.projectFilter;
+        pipeline.querySelectorAll('button[data-project-filter]').forEach((button) => {
+          button.setAttribute('aria-pressed', String(button === filter));
+        });
+        pipeline.querySelectorAll<HTMLElement>('[data-project-state]').forEach((card) => {
+          card.hidden = state !== 'all' && card.dataset.projectState !== state;
+        });
+        return;
+      }
       const link=(e.target as Element).closest<HTMLAnchorElement>('a');
       if (!link) return;
       const href=link.href;
@@ -42,5 +55,17 @@ export default function ApprovedPublicPage({html, page,locale='th'}: {html:strin
     return ()=>{cancelled=true;disposeLanguage();nodes.forEach(n=>n.remove());el?.removeEventListener('click',track);};
   },[page,html,locale]);
   const css=page==='home'?'page.css':page==='library'?'members.css':'dashboard.css';
-  return <><link rel="stylesheet" href={`/dongfunda-assets/r04/${page}/${css}`} />{page !== 'home' && <><link rel="stylesheet" href="/dongfunda-assets/shared/dashboard-support.css" /><link rel="stylesheet" href="/dongfunda-assets/shared/research-language.css" /></>}<link rel="stylesheet" href="/dongfunda-assets/shared/contact-bar.css" /><div ref={root} id="approved-public-content" dangerouslySetInnerHTML={{__html:content}} /></>;
+  return <>
+    <link rel="stylesheet" href={`/dongfunda-assets/r04/${page}/${css}`} />
+    {page !== 'home' && <>
+      <link rel="stylesheet" href="/dongfunda-assets/shared/dashboard-support.css" />
+      <link rel="stylesheet" href="/dongfunda-assets/shared/research-language.css" />
+    </>}
+    <link rel="stylesheet" href="/dongfunda-assets/shared/contact-bar.css" />
+    {isStockReport && <>
+      <link rel="stylesheet" href="/dongfunda-assets/shared/analyst-summary.css" />
+      <link rel="stylesheet" href="/dongfunda-assets/shared/one-report-sections.css" />
+    </>}
+    <div ref={root} id="approved-public-content" className={isStockReport ? 'one-report-page' : undefined} dangerouslySetInnerHTML={{__html:content}} />
+  </>;
 }
