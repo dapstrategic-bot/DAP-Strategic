@@ -27,3 +27,26 @@ body{padding-bottom:115px}.dap-footer{background:#050a14;border-top:1px solid #2
  .research-hub .template-note{font-size:13px;line-height:1.7}
  .dap-contact-bar .contact-line[data-template-request] strong{font-size:clamp(10px,2.7vw,13px)}
 }
+
+.home-account-actions {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.home-account-actions .btn {
+  min-height: 44px;
+  padding: 8px 13px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+@media (max-width: 1250px) {
+  .header-inner:has(.home-account-actions) .dongfunda-nav { order: 3; }
+}
+@media (max-width: 440px) {
+  .header-inner:has(.home-account-actions) { padding-inline: 12px; gap: 8px; }
+  .header-inner:has(.home-account-actions) .brand { font-size: 15px; gap: 6px; }
+  .header-inner:has(.home-account-actions) .brand img { width: 32px; height: 32px; }
+  .home-account-actions { gap: 6px; }
+  .home-account-actions .btn { font-size: 12px; padding-inline: 9px; }
+}

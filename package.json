@@ -8,11 +8,13 @@
     "start": "next start",
     "lint": "eslint .",
     "clean": "next clean",
-    "prebuild": "node scripts/sync-tonrob-sitemap.cjs && node scripts/sync-dongfunda-seo.cjs && node scripts/prerender-bdms.cjs && node scripts/build-financial-pages.cjs && node scripts/prerender-hmpro.cjs && node scripts/prerender-cpall.cjs"
+    "prebuild": "node scripts/sync-tonrob-sitemap.cjs && node scripts/sync-dongfunda-seo.cjs && node scripts/prerender-bdms.cjs && node scripts/build-financial-pages.cjs && node scripts/prerender-hmpro.cjs && node scripts/prerender-cpall.cjs",
+    "postbuild": "node scripts/migrate-dongfunda-members.cjs"
   },
   "dependencies": {
     "@google/genai": "^1.17.0",
     "@hookform/resolvers": "^5.2.1",
+    "@neondatabase/serverless": "1.1.0",
     "@next/third-parties": "^16.2.6",
     "@sanity/client": "^7.22.0",
     "autoprefixer": "^10.4.21",

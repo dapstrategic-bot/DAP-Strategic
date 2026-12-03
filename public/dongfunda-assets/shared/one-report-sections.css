@@ -73,7 +73,54 @@
 .one-report-page .project-card[data-project-state="reported"] span{ color: #a4dac6; }
 .one-report-page .project-card a{ text-decoration: underline; }
 
+.one-report-page #bdms-financial-highlights {
+  margin-block: 24px;
+  scroll-margin-top: calc(var(--research-header-height, 120px) + 105px);
+}
+.one-report-page .bdms-highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 174px), 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+.one-report-page .bdms-highlight-grid > div {
+  display: grid;
+  align-content: space-between;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid #34475f;
+  border-radius: 10px;
+  background: #0e1b2d;
+}
+.one-report-page .bdms-highlight-grid dt { color: #b9c9df; font-size: 14px; line-height: 1.4; }
+.one-report-page .bdms-highlight-grid dd { display: grid; gap: 4px; margin: 0; font-variant-numeric: tabular-nums; }
+.one-report-page .bdms-highlight-grid strong { font-size: 22px; color: #f5f7fc; line-height: 1.2; }
+.one-report-page .bdms-highlight-up { color: #a4dac6; }
+.one-report-page .bdms-highlight-down { color: #f5a4a7; }
+.one-report-page .bdms-highlight-source { margin: 0; font-size: 13px; }
+.one-report-page .bdms-highlight-source a { color: #e8ce8b; text-decoration: underline; }
+.one-report-page .bdms-highlight-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid #34475f;
+  margin-top: 18px;
+  padding-top: 16px;
+}
+.one-report-page .bdms-highlight-cta p { margin: 0; }
+.one-report-page .bdms-highlight-cta a {
+  border-radius: 8px;
+  color: #141820;
+  background: #e2c477;
+  font-weight: 700;
+  padding: 9px 14px;
+  text-decoration: none;
+}
+
 @media (max-width: 720px) {
   .one-report-page .project-pipeline-list{ grid-template-columns: 1fr; }
   .one-report-page .project-pipeline, .one-report-page #analyst-summary, .one-report-page #business-development{ scroll-margin-top: 135px; }
+  .one-report-page #bdms-financial-highlights { scroll-margin-top: 135px; }
 }

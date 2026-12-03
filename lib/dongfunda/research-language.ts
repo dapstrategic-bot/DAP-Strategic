@@ -2,12 +2,16 @@ import translations from './research-translations.json';
 import pipeline from './one-report-pipeline.json';
 import {fourChannelContactHtml} from './contact-bar';
 import {addResearchTemplateCta} from './research-template-cta';
+import {bdmsHighlightTranslations} from './bdms-financial-highlights';
+import {DONGFUNDA_MEMBERS_PATH, membershipPreviewEnabled} from './bdms-access';
 
 export type ResearchLocale = 'th' | 'en';
 const pipelineTranslations = [...pipeline.hmpro, ...pipeline.cpall]
   .flatMap(({th,en}) => th.map((phrase, index) => [phrase,en[index]]));
 const dictionary:Record<string,string> = {
   ...translations,
+  ...bdmsHighlightTranslations,
+  'สมาชิกเว็บไซต์': 'Website membership',
   ...Object.fromEntries(pipelineTranslations),
 };
 const ordered=Object.entries(dictionary).filter(([key])=>key!=='ปี').sort((a,b)=>b[0].length-a[0].length);
@@ -33,7 +37,7 @@ const decodeHtml=(s:string)=>s.replace(/&(?:amp|lt|gt|quot|apos|#39|#x[\da-f]+|#
 const textAttributes=['placeholder','aria-label','alt','title'];
 export const researchLocalePath=(path:string,locale:ResearchLocale)=>locale==='en'?'/en'+path:path;
 export function researchLanguageBar(path:string){
-  return `<div class="locale-bar" data-th-path="${path}"><div class="locale-links"><a href="/dongfunda">DongFunda</a><a href="/dongfunda/one-report">สรุป One Report</a><a href="/dongfunda/financial-statements">งบการเงิน</a></div><div class="language-switch" role="group" aria-label="Language"><button type="button" data-locale="th" aria-label="ภาษาไทย" aria-pressed="true">TH</button><span aria-hidden="true">|</span><button type="button" data-locale="en" aria-label="English" aria-pressed="false">EN</button></div><noscript><a href="${path}" hreflang="th">ไทย</a> | <a href="/en${path}" hreflang="en">English</a></noscript></div>`;
+  return `<div class="locale-bar" data-th-path="${path}"><div class="locale-links"><a href="/dongfunda">DongFunda</a><a href="/dongfunda/one-report">สรุป One Report</a><a href="/dongfunda/financial-statements">งบการเงิน</a>${membershipPreviewEnabled() ? `<a href="${DONGFUNDA_MEMBERS_PATH}">สมาชิกเว็บไซต์</a>` : ''}</div><div class="language-switch" role="group" aria-label="Language"><button type="button" data-locale="th" aria-label="ภาษาไทย" aria-pressed="true">TH</button><span aria-hidden="true">|</span><button type="button" data-locale="en" aria-label="English" aria-pressed="false">EN</button></div><noscript><a href="${path}" hreflang="th">ไทย</a> | <a href="/en${path}" hreflang="en">English</a></noscript></div>`;
 }
 function localizedLinks(html:string,locale:ResearchLocale){
   if(locale==='th')return html;

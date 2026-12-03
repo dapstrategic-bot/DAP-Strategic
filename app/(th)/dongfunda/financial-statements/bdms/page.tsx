@@ -2,5 +2,6 @@ import ResearchStructuredData from '@/lib/dongfunda/approved-public/ResearchStru
 import FinancialPublicPage from '@/components/dongfunda/FinancialPublicPage';
 import {financialHtml} from '@/lib/dongfunda/approved-public/financial-rendered';
 import {researchMetadata} from '@/lib/dongfunda/research-seo';
+import {addBdmsDashboardEntry} from '@/lib/dongfunda/bdms-dashboard-entry';
 export const metadata=researchMetadata('financial-statements','bdms');
-export default function Page(){return <><ResearchStructuredData section="financial-statements" company="bdms"/><FinancialPublicPage html={financialHtml.bdms}/></>;}
+export default function Page(){return <><ResearchStructuredData section="financial-statements" company="bdms"/><FinancialPublicPage html={addBdmsDashboardEntry(financialHtml.bdms)}/></>;}
