@@ -9,3 +9,9 @@ coverage/
 *.tsbuildinfo
 review/dongfunda/*.png
 review/dongfunda/*.json
+
+/lib/dongfunda/helth-financials.json
+/tmp/helth-group-code-*.txt
+/tmp/helth-group-release-*/
+/tmp/helth-group-base-*.zip
+/tmp/helth-group-persist-*/
