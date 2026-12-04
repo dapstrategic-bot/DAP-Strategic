@@ -93,14 +93,13 @@ export function renderHelthDashboard(preview: boolean, audience: 'course' | 'you
     .controls,.stats,.charts,.details {margin-top:22px}
     .controls,.stats {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
     .controls label {display:grid;gap:5px;font-size:.95rem}
-    select {font:inherit;width:100%;min-height:44px;background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:8px;padding:6px 10px}
-    .metric-label {color:var(--gold);font-weight:700}
-    .metric-field {position:relative;display:block}
-    .metric-field select {appearance:none;background:#30291e;border:2px solid var(--gold);padding:6px 38px 6px 12px;font-weight:700;cursor:pointer}
-    .metric-field select:hover {background:#3c3220}
-    .metric-field select:focus-visible {outline:2px solid var(--gold);outline-offset:3px}
-    .metric-field select option {background:var(--panel);color:var(--text)}
-    .metric-field::after {content:"";position:absolute;top:50%;right:16px;width:9px;height:9px;border:solid var(--gold);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+    .control-label {color:var(--gold);font-weight:700}
+    .control-field {position:relative;display:block}
+    .control-field select {appearance:none;width:100%;min-height:44px;background:#30291e;color:var(--text);border:2px solid var(--gold);border-radius:8px;padding:6px 38px 6px 12px;font:inherit;font-weight:700;cursor:pointer}
+    .control-field select:hover {background:#3c3220}
+    .control-field select:focus-visible {outline:2px solid var(--gold);outline-offset:3px}
+    .control-field select option {background:var(--panel);color:var(--text)}
+    .control-field::after {content:"";position:absolute;top:50%;right:16px;width:9px;height:9px;border:solid var(--gold);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg);pointer-events:none}
     .stat,.panel {background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(12px,2vw,22px);min-width:0}
     .value {display:block;font-size:clamp(1.25rem,2.6vw,1.85rem);font-weight:700;font-variant-numeric:tabular-nums}
     .caption {font-size:.9rem;color:var(--muted)}
@@ -151,11 +150,17 @@ export function renderHelthDashboard(preview: boolean, audience: 'course' | 'you
     </section>
     <div class="controls">
       <label for="metric">
-        <span class="metric-label">กดเลือกตัวชี้วัด</span>
-        <span class="metric-field"><select id="metric">${metricOptions}</select></span>
+        <span class="control-label">กดเลือกตัวชี้วัด</span>
+        <span class="control-field"><select id="metric">${metricOptions}</select></span>
       </label>
-      <label>หุ้น<select id="stock">${stockOptions}</select></label>
-      <label>งวดที่ใช้จัดอันดับ<select id="period"><option value="5" id="latest-option">9 เดือน 2569</option>${periodOptions}<option value="average">เฉลี่ยงบเต็มปี</option></select></label>
+      <label for="stock">
+        <span class="control-label">กดเลือกหุ้น</span>
+        <span class="control-field"><select id="stock">${stockOptions}</select></span>
+      </label>
+      <label for="period">
+        <span class="control-label">กดเลือกงวดที่ใช้จัดอันดับ</span>
+        <span class="control-field"><select id="period"><option value="5" id="latest-option">9 เดือน 2569</option>${periodOptions}<option value="average">เฉลี่ยงบเต็มปี</option></select></span>
+      </label>
     </div>
     <div class="stats" aria-live="polite">
       <section class="stat"><span id="current-label"></span><strong class="value" id="current-value"></strong><p class="caption" id="rank"></p></section>
